@@ -33,7 +33,7 @@ public class QueueLL
     //enqueue()
     public void enqueue(int value)
     {
-        // Step 1: Create new node
+        // Step 1: Create new node 
         Node newNode = new Node(value);
 
         // Step 2: Check if queue is empty
