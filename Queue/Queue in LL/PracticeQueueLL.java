@@ -95,7 +95,7 @@ public class PracticeQueueLL
 
         while(temp != null)
         {
-            System.out.print(temp.data);
+            System.out.print(temp.data + " ");
             temp = temp.next;
         }
     }
