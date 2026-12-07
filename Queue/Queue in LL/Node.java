@@ -7,7 +7,7 @@ public class Node
     Node(int value)
     {
         this.data = value;
-        next = null;
+        this.next = null;
     }
     
 }
