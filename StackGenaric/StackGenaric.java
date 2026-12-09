@@ -7,9 +7,9 @@ public class StackGenaric<T>
     @SuppressWarnings("unchecked")
     StackGenaric(int size)
     {
-        this.size = size; // cuurent size
+        this.size = size;
         top = -1;
-        stack = (T[])new Object[size]; //Array created agirudu
+         this.stack = (T[]) new Object[size];
     }
 
     //isEmpty()

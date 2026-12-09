@@ -18,6 +18,10 @@ public class DriverGenerics {
 
         Pair<String, Integer> myPair = new Pair<>("algo", 365);
         System.out.println(myPair.toString());
+
+        
+
+
         
 
     } 
