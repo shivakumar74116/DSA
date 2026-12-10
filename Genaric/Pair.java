@@ -1,7 +1,7 @@
 // Section 4: Two type parameters
 public class Pair<K, V> {
-    private final K key;
-    private final V value;
+    private K key;
+    private V value;
 
     public Pair(K key, V value) {
         this.key = key;
