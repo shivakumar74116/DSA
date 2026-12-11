@@ -37,7 +37,11 @@ public class HashmapDemo
 
         //remove
         map.remove(102);
-        System.out.println(map.entrySet());
+        System.out.println(map);
+
+        //clear
+        map.clear();
+        System.out.println(map);
 
     
     }
