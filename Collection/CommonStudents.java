@@ -23,8 +23,8 @@ public class CommonStudents
         batch2.add("Harsh");
         System.out.println(batch2);
 
-        // ArrayList<String> commonStudents = getCommonStudents(batch1, batch2);
-        // System.out.println(commonStudents);
+        //ArrayList<String> commonStudents = getCommonStudents(batch1, batch2);
+        //System.out.println(commonStudents);
 
         //ArrayList<String> getCommonStudents = getCommonStudentsFastUsingHashSet(batch1, batch2);
         //System.out.println(getCommonStudents);
