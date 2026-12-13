@@ -29,7 +29,7 @@ public class DistictOfTwoArrays {
         ArrayList<Integer> result = new ArrayList<>();
         ArrayList<Integer> result2 = new ArrayList<>();
 
-        HashSet<Integer> list1 = new HashSet<>(nums1);
+        HashSet<Integer> list1 = new HashSet<>(nums1); 
 
         HashSet<Integer> list2 = new HashSet<>(nums2);
 
